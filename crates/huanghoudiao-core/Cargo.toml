@@ -1,0 +1,9 @@
+[package]
+name = "huanghoudiao-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Yellow-throated Marten (huanghoudiao) — pure-Rust EPM planning, signed hierarchy roll-up, driver & reciprocal cost allocation, and PVM/FX variance bridge engine"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

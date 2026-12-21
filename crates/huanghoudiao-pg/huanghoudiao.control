@@ -1,0 +1,5 @@
+comment = 'huanghoudiao: pure-Rust EPM planning, signed hierarchy roll-up, driver & reciprocal allocation, and PVM/FX variance bridge'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/huanghoudiao'
+relocatable = false
+superuser = false
