@@ -1,5 +1,7 @@
 # 黃喉貂 `huanghoudiao`
 
+![黃喉貂 huanghoudiao](assets/huanghoudiao-hero.jpg)
+
 Pure-Rust PostgreSQL 19 EPM planning, signed hierarchy roll-up, driver and reciprocal cost allocation, and PVM/FX variance bridge extension — plus a standalone zero-dependency CLI.
 
 Part of the **Taiwan Wildlife PostgreSQL Extension Family** (#18). Designed around functional pure-computation in PostgreSQL memory using native PostgreSQL standard types (`double precision[]`, `text[]`, `boolean[]`, `jsonb`), with zero vanity custom data types and zero external runtime dependencies.
@@ -41,6 +43,15 @@ Part of the **Taiwan Wildlife PostgreSQL Extension Family** (#18). Designed arou
 - 14/14 functions verified `provolatile = 'i'` (`IMMUTABLE`) and `proparallel = 's'` (`PARALLEL SAFE`).
 - 50,000-row Hamilton allocation benchmark on PG 19.0: `15.702 ms` (4 parallel workers) vs `27.770 ms` (serial).
 - Full SQL verification script: `tests/pg19_verify.sql`.
+
+
+## Cross-Animal Pipeline: `huanghoudiao` × `baseniao` (100% In-DB PNGs)
+
+Because `huanghoudiao` speaks native PostgreSQL standard types (`double precision[]`, `text[]`, `jsonb`), its variance bridge and What-If sensitivity outputs pipe directly into `baseniao` (`baseniao_bar_svg`, `baseniao_heatmap_svg`, `baseniao_svg_to_png`) inside a single SQL CTE without Python or external BI servers:
+
+![Variance Bridge rendered in PG 19.0](assets/hhd-baseniao-variance-bridge.png)
+
+![What-If Sensitivity Heatmap rendered in PG 19.0](assets/hhd-baseniao-whatif-heatmap.png)
 
 ## License
 
