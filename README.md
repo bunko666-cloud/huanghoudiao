@@ -1,5 +1,7 @@
 # 黃喉貂 `huanghoudiao`
 
+<p align="center"><img src="assets/huanghoudiao-logo.jpg" width="200" alt="huanghoudiao logo" /></p>
+
 ![黃喉貂 huanghoudiao](assets/huanghoudiao-hero.jpg)
 
 Pure-Rust PostgreSQL 19 EPM planning, signed hierarchy roll-up, driver and reciprocal cost allocation, and PVM/FX variance bridge extension — plus a standalone zero-dependency CLI.
